@@ -1,4 +1,4 @@
-// Copyright (c) 2025 Qualcomm Innovation Center, Inc. All rights reserved.
+// Copyright (c) Qualcomm Technologies, Inc. All rights reserved.
 // SPDX-License-Identifier: BSD-3-Clause-Clear
 
 #ifndef _QRB_ROS_CV_TENSOR_COMMON_PROCESS_HPP_
